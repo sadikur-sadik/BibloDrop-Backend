@@ -2,7 +2,6 @@
 /node_modules
 
 # Environment variables
-.env*
 !.env.example
 
 # Logs
@@ -25,5 +24,5 @@ Thumbs.db
 .nyc_output
 
 # Editor/IDE settings
-.vscode/
 .idea/
+config.bat
